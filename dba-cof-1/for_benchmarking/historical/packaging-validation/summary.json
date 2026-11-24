@@ -1,0 +1,59 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "case": "nominal",
+      "status": "PASS",
+      "elapsed_s": 8.84608345804736,
+      "stability": "STABLE",
+      "coordinates": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "residual": [
+        2.1632138322696126e-13,
+        -3.2810310102650993e-11,
+        0,
+        0
+      ],
+      "max_matrix_error": 6.312142808440058e-09,
+      "relative_energy_drift": -1.0689269251177055e-14,
+      "command": [
+        "/Users/adelmann/git/opalx/omp-build/bin/opalx",
+        "--info",
+        "1",
+        "cof.in"
+      ],
+      "input_sha256": "36f7bf6a836f3f2bf0833be87d741de2e4aa6b11dca50d5d8b98f738174a9e50"
+    },
+    {
+      "case": "displaced",
+      "status": "PASS",
+      "elapsed_s": 22.323464625049382,
+      "stability": "STABLE",
+      "coordinates": [
+        8.285518051217565e-14,
+        3.9772628795807513e-13,
+        -2.3676737054986818e-18,
+        9.957395867214822e-16
+      ],
+      "residual": [
+        -4.5086373159053966e-13,
+        2.60244103930062e-11,
+        -7.257402152143309e-20,
+        -1.9777771645264477e-15
+      ],
+      "max_matrix_error": 4.422778587809262e-09,
+      "relative_energy_drift": 0,
+      "command": [
+        "/Users/adelmann/git/opalx/omp-build/bin/opalx",
+        "--info",
+        "1",
+        "cof.in"
+      ],
+      "input_sha256": "7015d77e0d19c4f874e8c111edad2c96d1d9a08c7595722cadb22bf1f7e3d2c3"
+    }
+  ]
+}

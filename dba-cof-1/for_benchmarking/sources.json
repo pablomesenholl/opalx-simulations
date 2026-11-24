@@ -1,0 +1,87 @@
+{
+  "repository": "opalx-simulations",
+  "study": "dba-cof-1",
+  "reviewed_revision": "14eff7e606dc230284e6802d8c431b44ab2500bf",
+  "files": {
+    "inputs/cof.in": {
+      "source": "cof.in",
+      "sha256": "36f7bf6a836f3f2bf0833be87d741de2e4aa6b11dca50d5d8b98f738174a9e50",
+      "matches_reviewed_commit": true
+    },
+    "inputs/generate_analytic.py": {
+      "source": "analysis/generate_analytic.py",
+      "sha256": "89be70e41e85e835fde9441c336a99b823b233168f7bf09311756ffff8f07318",
+      "matches_reviewed_commit": true
+    },
+    "baseline/cell-slope-map.txt": {
+      "source": "reference/cell-slope-map.txt",
+      "sha256": "6d223f571c65120286632caeba1b3d53bcee83b5c24b50703f87672e7bc55839",
+      "matches_reviewed_commit": true
+    },
+    "baseline/ring-slope-map.txt": {
+      "source": "reference/ring-slope-map.txt",
+      "sha256": "b26bce10a309d96b0077f2d42102e15314bb1412eff314a85643e39ac81e5367",
+      "matches_reviewed_commit": true
+    },
+    "baseline/ring-mechanical-map.txt": {
+      "source": "reference/ring-mechanical-map.txt",
+      "sha256": "e66f907612f8388c7d9b2f34b6ede4f95c7b4e0ca0784f532e4554be01ac7f6d",
+      "matches_reviewed_commit": true
+    },
+    "baseline/summary.json": {
+      "source": "reference/summary.json",
+      "sha256": "311c5438241a7a2bf5f3e19ce86c796fd62cd9e75f68d9a3d3a95a8183b0e77a",
+      "matches_reviewed_commit": true
+    },
+    "historical/my-validation/summary.json": {
+      "source": "results/my-validation/opalx/summary.json",
+      "sha256": "6a072e103f294291050b37fdf39b01f0e15a5d734c5ac1d1473399c6ed17035b",
+      "matches_reviewed_commit": false
+    },
+    "historical/my-validation/nominal/closed-orbit.json": {
+      "source": "results/my-validation/opalx/nominal/closed-orbit.json",
+      "sha256": "256cdf4ab065c540d880d4e5343d08c520c9a613663bd974b523bed5a95ecab7",
+      "matches_reviewed_commit": false
+    },
+    "historical/my-validation/displaced/closed-orbit.json": {
+      "source": "results/my-validation/opalx/displaced/closed-orbit.json",
+      "sha256": "12228b31d941ecf3f5b32c2deb2f3196dc4bb90ca2b7b682e726d82d702fc357",
+      "matches_reviewed_commit": false
+    },
+    "historical/packaging-validation/summary.json": {
+      "source": "results/packaging-validation/opalx/summary.json",
+      "sha256": "f0a48e2504a89f144d16b4ca04f94c015be423bc6de0906128ae914185dcdfbf",
+      "matches_reviewed_commit": false
+    },
+    "historical/packaging-validation/nominal/closed-orbit.json": {
+      "source": "results/packaging-validation/opalx/nominal/closed-orbit.json",
+      "sha256": "0f3c95d924321c1e84f5495aa899d9de684b16403dbb1a99100b1313808f3da9",
+      "matches_reviewed_commit": false
+    },
+    "historical/packaging-validation/displaced/closed-orbit.json": {
+      "source": "results/packaging-validation/opalx/displaced/closed-orbit.json",
+      "sha256": "d1faac679ae9b3362fd6090c413bc611ee84f04154c1337544dba40618cccf29",
+      "matches_reviewed_commit": false
+    },
+    "historical/stability-diagnosis/diagnosis.md": {
+      "source": "results/stability-diagnosis/diagnosis.md",
+      "sha256": "53e4fc991e25cf22307412f326f193ba2b9261058aab0e2e8d700a79f5711e34",
+      "matches_reviewed_commit": false
+    },
+    "historical/stability-diagnosis/fd-double/closed-orbit.json": {
+      "source": "results/stability-diagnosis/fd-double/closed-orbit.json",
+      "sha256": "5b84d663342b8ea75667d992397e0c6e3459d568bca4a2f51a3f9dcb239f5dad",
+      "matches_reviewed_commit": false
+    },
+    "historical/stability-diagnosis/fd-double/cof.in": {
+      "source": "results/stability-diagnosis/fd-double/cof.in",
+      "sha256": "b2c252aedba48227874ac78a412f1dba044df72b48909211d20ed40bed23dd8c",
+      "matches_reviewed_commit": false
+    },
+    "historical/stability-diagnosis/baseline-comparison.json": {
+      "source": "results/stability-diagnosis/baseline-comparison.json",
+      "sha256": "5782122c47dc0f8905783dc6164ee987a7cc6c1ca1b64b83fb20194884d7465e",
+      "matches_reviewed_commit": false
+    }
+  }
+}

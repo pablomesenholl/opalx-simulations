@@ -1,0 +1,47 @@
+{
+  "repository": "opalx-simulations",
+  "study": "dba-lattice",
+  "reviewed_revision": "14eff7e606dc230284e6802d8c431b44ab2500bf",
+  "files": {
+    "inputs/machine.py": {
+      "source": "model/machine.py",
+      "sha256": "ae7e51c02410620be7d59eb394999f9eb52240b186f0daeb1cee1024284ec735",
+      "matches_reviewed_commit": true
+    },
+    "inputs/optimize.py": {
+      "source": "model/optimize.py",
+      "sha256": "cc19fcc48613c72007df190aa9412d6f2a272ff9c1a398dae5032a0afc4650c0",
+      "matches_reviewed_commit": true
+    },
+    "inputs/cell.json": {
+      "source": "model/cell.json",
+      "sha256": "19ff08956edc1dd10edf9413d15f719c0a9a72149e943581b0d41d17aedfa858",
+      "matches_reviewed_commit": true
+    },
+    "baseline/machine.json": {
+      "source": "model/machine.json",
+      "sha256": "dbb7ca03a7ec857cf53b8c5a1735fb5073489d91e5a4dd5966eaaa8808b04362",
+      "matches_reviewed_commit": true
+    },
+    "baseline/matched-cell.json": {
+      "source": "designs/demo-qx0.8-qy1.7/cell.json",
+      "sha256": "a50e4a224709997690b318a5c1868ff8ed45635486502e0991e998578ed123bb",
+      "matches_reviewed_commit": true
+    },
+    "baseline/matched-machine.json": {
+      "source": "designs/demo-qx0.8-qy1.7/machine.json",
+      "sha256": "3cacd7f9f1204485e45e98defdf0b5eaae160d548352dffaaaf4390cd97a7c90",
+      "matches_reviewed_commit": true
+    },
+    "inputs/bare-cof.in": {
+      "source": "tune-shift-ring/bare-cof.in",
+      "sha256": "b1820f2447bfbd194c016736d81ec71284f6a13a1aabe3cf079192c8083e8fa3",
+      "matches_reviewed_commit": true
+    },
+    "historical/bare-reference.json": {
+      "source": "tune-shift-ring/analysis/bare-reference.json",
+      "sha256": "6aec3cfbd02905f8d1d9f4885ea9890b0f80c2f39dd464eda2e5362a77ee45bb",
+      "matches_reviewed_commit": true
+    }
+  }
+}

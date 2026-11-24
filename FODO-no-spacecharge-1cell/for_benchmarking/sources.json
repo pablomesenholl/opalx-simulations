@@ -1,0 +1,32 @@
+{
+  "repository": "opalx-simulations",
+  "study": "FODO-no-spacecharge-1cell",
+  "reviewed_revision": "14eff7e606dc230284e6802d8c431b44ab2500bf",
+  "files": {
+    "inputs/fodo.in": {
+      "source": "FODO-no-spacecharge.in",
+      "sha256": "a0afb3f41132ebb269902b0178d4011d56ca78fb01964f06887acdc15b3fd733",
+      "matches_reviewed_commit": true
+    },
+    "inputs/fodo_analysis.py": {
+      "source": "fodo_analysis.py",
+      "sha256": "1dfcb62773af590dbc00b49b9a85129e42ef439a4bee0304bd00eb9b6a3e0c5b",
+      "matches_reviewed_commit": true
+    },
+    "historical/validation_report.txt": {
+      "source": "plots/validation_report.txt",
+      "sha256": "db8602a398199578df7c16a3bd5b2f085a8a450c43af39c1c0e1388f99bf54a0",
+      "matches_reviewed_commit": true
+    },
+    "historical/FODO-no-spacecharge.stat": {
+      "source": "FODO-no-spacecharge.stat",
+      "sha256": "61d67776f89f5087feb322381ff921a3209fdf5915a3eb501813a2bc77acc74c",
+      "matches_reviewed_commit": false
+    },
+    "historical/FODO-no-spacecharge.h5": {
+      "source": "FODO-no-spacecharge.h5",
+      "sha256": "b4f73bc58be929bf1a1785e4ff2fd7df0298ee78607d433aa2d50b1d79fb6a05",
+      "matches_reviewed_commit": false
+    }
+  }
+}

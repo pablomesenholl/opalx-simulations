@@ -1,0 +1,59 @@
+{
+  "all_passed": false,
+  "cases": [
+    {
+      "case": "nominal",
+      "status": "FAIL",
+      "elapsed_s": 497.3233839080003,
+      "stability": "UNSTABLE",
+      "coordinates": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "residual": [
+        -3.008296459071636e-13,
+        5.958777373034676e-11,
+        0,
+        0
+      ],
+      "max_matrix_error": 8.444782234606762e-09,
+      "relative_energy_drift": 2.6723173127942637e-15,
+      "command": [
+        "/home/pablo/semester-project/OPALX/build_serial/src/opalx",
+        "--info",
+        "1",
+        "cof.in"
+      ],
+      "input_sha256": "36f7bf6a836f3f2bf0833be87d741de2e4aa6b11dca50d5d8b98f738174a9e50"
+    },
+    {
+      "case": "displaced",
+      "status": "PASS",
+      "elapsed_s": 1215.3775889810004,
+      "stability": "STABLE",
+      "coordinates": [
+        -9.985948075580264e-13,
+        1.1272696565223637e-11,
+        -2.366566420851203e-18,
+        9.953489986536796e-16
+      ],
+      "residual": [
+        1.0817372825639926e-12,
+        -4.127255499644669e-11,
+        -7.279030564746761e-20,
+        -1.9769551538456162e-15
+      ],
+      "max_matrix_error": 1.1011493411539064e-08,
+      "relative_energy_drift": 4.879883788580829e-15,
+      "command": [
+        "/home/pablo/semester-project/OPALX/build_serial/src/opalx",
+        "--info",
+        "1",
+        "cof.in"
+      ],
+      "input_sha256": "7015d77e0d19c4f874e8c111edad2c96d1d9a08c7595722cadb22bf1f7e3d2c3"
+    }
+  ]
+}
