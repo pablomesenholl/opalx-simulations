@@ -1,0 +1,29 @@
+{
+  "model": "Independent hard-edge thick-lens periodic FODO; linear, uncoupled, fixed-energy; no space charge.",
+  "inputs": {
+    "LQ": 0.5,
+    "LD": 0.5,
+    "k1": 1.5,
+    "sigma_x": 0.001,
+    "sigma_y": 0.001,
+    "Edes": 0.25
+  },
+  "beta_gamma": 0.7771026891006534,
+  "points": 1001,
+  "correlation_convention": "Covariance in (q,q'); p_q/(mc) = beta_gamma*q' in this paraxial reference, so signed correlations agree.",
+  "emittance_convention": "epsilon_n = beta_gamma*sqrt(det(Sigma_q_qprime)); conserved exactly in the specified linear reference.",
+  "source_sha256": {
+    "analytic_optics/make_figures.py": "3f22f83ae5f7b77ad169dcf6c7936126cd79e3f6c518c487a46c89cf6aa623f1",
+    "for_benchmarking/sources.json": "4a830aa5a9070ae1227af82b52ec6b924538e31e86ce1c4bca549bc08a52e156",
+    "for_benchmarking/inputs/fodo.in": "a0afb3f41132ebb269902b0178d4011d56ca78fb01964f06887acdc15b3fd733",
+    "for_benchmarking/inputs/fodo_analysis.py": "1dfcb62773af590dbc00b49b9a85129e42ef439a4bee0304bd00eb9b6a3e0c5b",
+    "for_benchmarking/analytic-optics.json": "50e167d144aa742afeb3136d41ef98e4b9036ffaf72f521b81d5a538ba22a9de"
+  },
+  "matplotlib_version": "3.11.2",
+  "numpy_version": "2.5.3",
+  "pdf_sha256": {
+    "analytic_correlations.pdf": "b8fb5e9641be23a015099322a5d9b51ed712cd04f1aced9745983c7481417d70",
+    "analytic_emittances.pdf": "65049b92cd8b8db00270628742840e76e9f0704f68ce797bbb0c6e6f8b015eb5",
+    "analytic_envelopes.pdf": "606f17d18dea0484e396884d0709b2228752153524ccb2c0a6e10a5fccfd3085"
+  }
+}

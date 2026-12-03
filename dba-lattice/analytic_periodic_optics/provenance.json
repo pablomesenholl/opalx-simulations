@@ -1,0 +1,101 @@
+{
+  "model": "Independent baseline six-cell 2.5 MeV proton ring; quadratic canonical Hamiltonian; exact linear hard-edge maps; zero current; no RF, fringe fields, nonlinearities or OPALX calculation.",
+  "coordinate_order": [
+    "x_m",
+    "px_over_p0",
+    "y_m",
+    "py_over_p0",
+    "zeta_m",
+    "eta"
+  ],
+  "dispersion_convention": "D=d(x)/d(eta), Dprime=d(px/p0)/d(eta); eta=dp/p0 to first order. Propagation includes M[:2,5].",
+  "twiss_convention": "Periodic Twiss forms R*T0*R.T in on-momentum (x,px/p0) and (y,py/p0); no emittance or distribution assigned.",
+  "archived_twiss_check": "Archive contains maps, not explicit Twiss values; entrance Twiss reconstructed from its cell-map blocks and compared with regenerated maps.",
+  "element_names": [
+    "B1",
+    "D1",
+    "Q",
+    "D2",
+    "B2"
+  ],
+  "element_lengths_m": [
+    1.0471975511965976,
+    1.0,
+    0.2,
+    1.0,
+    1.0471975511965976
+  ],
+  "element_boundaries_m": [
+    0.0,
+    1.0471975511965976,
+    2.0471975511965974,
+    2.2471975511965976,
+    3.2471975511965976,
+    4.294395102393195
+  ],
+  "points": 4297,
+  "maximum_grid_spacing_m": 0.001000000000000334,
+  "entrance_beta_alpha_gamma_xy": [
+    [
+      7.738156000262698,
+      0.0,
+      0.12922975447458707
+    ],
+    [
+      1.7591155259704194,
+      -9.908994572060581e-17,
+      0.5684674970100942
+    ]
+  ],
+  "minimum_beta_xy_m": [
+    3.2891478395701514,
+    1.759115525970419
+  ],
+  "entrance_dispersion_m_and_slope": [
+    9.337460094228828,
+    -4.440892098500623e-16
+  ],
+  "exit_minus_entrance_twiss_and_dispersion": [
+    4.440892098500626e-15,
+    -3.9396671391872534e-17,
+    5.551115123125783e-17,
+    -4.440892098500626e-16,
+    -3.420268163364461e-17,
+    1.1102230246251565e-16,
+    0.0,
+    -2.9582283945787943e-31
+  ],
+  "archived_full_tunes": [
+    0.7701075691328535,
+    1.6895363970202109
+  ],
+  "inverse_beta_integral_full_tunes": [
+    0.7701075691328962,
+    1.689536397020244
+  ],
+  "integral_minus_archived_tunes": [
+    4.2743586448068527e-14,
+    3.3084646133829665e-14
+  ],
+  "fine_minus_half_resolution_integral_tunes": [
+    -6.479261571712414e-13,
+    -4.904965322793942e-13
+  ],
+  "source_sha256": {
+    "analytic_periodic_optics/make_figure.py": "c8f1981f1b54310afa7efd0a8b135e6629dfd4925ac35954a84b46f0187831ad",
+    "for_benchmarking/sources.json": "1417a05830d32550c5678fa5d748ce409e841b335cb45f35079a48a194df2917",
+    "for_benchmarking/inputs/machine.py": "ae7e51c02410620be7d59eb394999f9eb52240b186f0daeb1cee1024284ec735",
+    "for_benchmarking/inputs/cell.json": "19ff08956edc1dd10edf9413d15f719c0a9a72149e943581b0d41d17aedfa858",
+    "for_benchmarking/baseline/machine.json": "dbb7ca03a7ec857cf53b8c5a1735fb5073489d91e5a4dd5966eaaa8808b04362"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "output_sha256": {
+    "dba_periodic_optics.pdf": "7e3a36e1f8ea3a127623c4dd1306f3fafed35d5139706b74e8228a129d671d9b",
+    "dba_periodic_optics.png": "18cd0e9ee81831426d4be6c1dbb7b4b082ffedadcc8d7cf22482609b8b22d374",
+    "dba_periodic_optics.csv": "522858dc804be07581d77ae3c410e90e2b6c5a4d0b4d63b8947f5ea72a57e84f"
+  }
+}

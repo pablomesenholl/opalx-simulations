@@ -1,0 +1,91 @@
+{
+  "model": "Existing independent quadratic canonical Hamiltonian; exact hard-edge element maps; zero current; no OPALX.",
+  "tune_branch": "Six times the reference cell phase in (0,2*pi), with orientation selected by M12; no principal-phase folding.",
+  "grid_shape_g_by_drift": [
+    301,
+    301
+  ],
+  "grid_steps_ld_g": [
+    0.0004999999999999449,
+    0.0009999999999998899
+  ],
+  "drift_bounds_m": [
+    0.95,
+    1.1
+  ],
+  "g_bounds_m2": [
+    2.7,
+    3.0
+  ],
+  "sampled_points": 90601,
+  "unstable_points": 0,
+  "maximum_absolute_cell_half_trace_xy": [
+    0.751044414135356,
+    0.3221087122174487
+  ],
+  "stable_tune_ranges_xy": [
+    [
+      0.688651176175766,
+      0.8670340011846718
+    ],
+    [
+      1.6078441530020513,
+      1.8131749816492218
+    ]
+  ],
+  "baseline": {
+    "ld_g": [
+      1.0,
+      2.84
+    ],
+    "full_tunes": [
+      0.770107569132853,
+      1.6895363970202109
+    ]
+  },
+  "matched": {
+    "ld_g": [
+      1.039177049644023,
+      2.8136453595662796
+    ],
+    "full_tunes": [
+      0.8,
+      1.7
+    ]
+  },
+  "plotted_contour_intersection_ld_g": [
+    1.0391770590917,
+    2.8136453769655
+  ],
+  "intersection_minus_optimizer_ld_g": [
+    9.447677085105965e-09,
+    1.739922028676233e-08
+  ],
+  "reference_full_tunes_at_plotted_intersection": [
+    0.7999999998457497,
+    1.700000012251119
+  ],
+  "grid_vs_reference_max_tune_difference_25_checks": 0.0,
+  "limits": "Finite parameter grid; stability refers to transverse linear cell optics, not collective, nonlinear or numerical-tracking stability.",
+  "source_sha256": {
+    "analytic_tune_matching/make_figure.py": "40e9d8d210574f415111c066f0703f08b810aa1e19ba9d905a97954b6ce1e3d5",
+    "for_benchmarking/sources.json": "1417a05830d32550c5678fa5d748ce409e841b335cb45f35079a48a194df2917",
+    "for_benchmarking/inputs/machine.py": "ae7e51c02410620be7d59eb394999f9eb52240b186f0daeb1cee1024284ec735",
+    "for_benchmarking/inputs/optimize.py": "cc19fcc48613c72007df190aa9412d6f2a272ff9c1a398dae5032a0afc4650c0",
+    "for_benchmarking/inputs/cell.json": "19ff08956edc1dd10edf9413d15f719c0a9a72149e943581b0d41d17aedfa858",
+    "for_benchmarking/baseline/machine.json": "dbb7ca03a7ec857cf53b8c5a1735fb5073489d91e5a4dd5966eaaa8808b04362",
+    "for_benchmarking/baseline/matched-cell.json": "a50e4a224709997690b318a5c1868ff8ed45635486502e0991e998578ed123bb",
+    "for_benchmarking/baseline/matched-machine.json": "3cacd7f9f1204485e45e98defdf0b5eaae160d548352dffaaaf4390cd97a7c90"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "output_sha256": {
+    "dba_tune_matching.pdf": "cf98636df8543e7030c1d89b9239a6df6d738a0b6044312e69cdf196e22ef2a8",
+    "dba_tune_matching.png": "a049e6f43c055ace311bb4ff59cb5f34c289ddd2bf75a5d7e8916f168e032134",
+    "tune_scan.npz": "9645593a7e316bf34b492997818e38ba4b1d9e3a2c19d73edd8419d3c2d392bd",
+    "tune_scan.csv.gz": "304d06798936948905abf82e126f4dd66c11adeffc0729b3275d8987308a2bec"
+  }
+}

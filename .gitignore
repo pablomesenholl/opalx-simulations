@@ -17,3 +17,9 @@ __pycache__/
 
 # virtual env
 .venv/
+
+# Temporary build/review files
+tmp/
+HANDOFF.md
+*.aux
+*.synctex.gz
